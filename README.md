@@ -1,3 +1,4 @@
+
 # Synchronous FIFO Design and Verification
 
 ## Project Overview
@@ -31,14 +32,26 @@ A parameterized Synchronous FIFO (First-In First-Out) designed using Verilog HDL
 5. Check Empty condition.
 
 ## Simulation
+
+Compile the Verilog files using Icarus Verilog:
+
 ```bash
-iverilog -g2012 -o fifo_sim rtl/
-synchronous_fifo.v testbench/
-synchronous_fifo_tb.v
+iverilog -g2012 -o fifo_sim synchronous_fifo.v synchronous_fifo_tb.v
+```
+
+Run the simulation:
+
+```bash
 vvp fifo_sim
+```
 
 ## Learning Outcomes
 - RTL Design fundamentals.
 - FIFO architecture.
 - Verilog coding.
 - Functional verification concepts.
+
+## Project Files
+- `synchronous_fifo.v` - FIFO RTL design.
+- `synchronous_fifo_tb.v` - FIFO testbench.
+- `Synchronous-FIFO-Simulation-Guide.md` - Simulation guide.
